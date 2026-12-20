@@ -1,4 +1,4 @@
-# waa-pm-advisory-board 上游同步与受控升级协议（`v3.0.0`）
+# waa-pm-advisory-board 上游同步与受控升级协议（`v3.1.0`）
 
 当用户说「上游 `pm-advisory-board` 有更新」「上游 `pm-skills` 有更新」「按 `UPGRADE.md` 只读评估适配方案」，或现役 `pm-*` 变动、四位作者推出新公开框架时，按本协议只读评估并受控升级。日常评审从 [SKILL.md](SKILL.md) 进入，不读本文件。读取本文件不授予改文件、联网、委派、安装或远端写入权限。
 
@@ -48,6 +48,6 @@
 仅改获批范围，守住四透镜统一 4 项单镜立场契约单源一致；日常文档只写现行规则，历史留给 [UPSTREAM-BASELINE.md](UPSTREAM-BASELINE.md)。
 
 ### S5 · 静态与语义验收并收口
-1. **静态门禁**：纯静态纯文本（0 脚本、0 执行位）；相对链接 0 断裂（含 `references/parallel-review.md` 与 4 透镜）；GFM 表 0 错列；`SKILL.md` 精炼与手动三锁完好；0 残留 `pm-advisor-*` / `pm-method-build-trap` / 角色扮演 / 委派协议副本；`11+1` 技能实名精确；0 本机绝对家目录路径泄露；
+1. **静态门禁**：纯静态纯文本（0 脚本、0 执行位）；相对链接 0 断裂（含 `references/parallel-review.md` 与 4 透镜）；GFM 表 0 错列；`SKILL.md` 精炼与手动三锁完好；输出模板围栏内 0 内部文件路径泄露；0 残留 `pm-advisor-*` / `pm-method-build-trap` / 角色扮演 / 委派协议副本；`11+1` 技能实名精确；0 本机绝对家目录路径泄露；
 2. **语义对照**（实质改透镜或规则时）：用未披露业务题检验正面直答原提案、轻重双模、双平面四态（零伪造反对票）、状态驱动降级门、同量纲分账、双时钟 `L1→L2` 封顶及不抢 `pm-review-board`；
 3. **收口**：刷新 [UPSTREAM-BASELINE.md](UPSTREAM-BASELINE.md) 快照与滚动简账（留最近 5 轮；许可变更同步 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)）。Git 操作须另行授权。

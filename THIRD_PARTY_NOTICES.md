@@ -1,8 +1,8 @@
-# Third-Party Notices & Methodological Attribution (`v3.0.0`)
+# Third-Party Notices & Methodological Attribution (`v3.1.0`)
 
 ## Clean-Room Authorship Statement
 
-All static plain-text files in this repository (`waa-pm-advisory-board` `v3.0.0`; Markdown files, `agents/openai.yaml`, and `LICENSE`; zero executable scripts) are **clean-room original works** authored from scratch for public open-source distribution under the MIT License. **No text, prompts, research notes, or member skill bodies are copied from any third-party skill repository.**
+All static plain-text files in this repository (`waa-pm-advisory-board` `v3.1.0`; Markdown files, `agents/openai.yaml`, and `LICENSE`; zero executable scripts) are **clean-room original works** authored from scratch for public open-source distribution under the MIT License. **No text, prompts, research notes, or member skill bodies are copied from any third-party skill repository.**
 
 > **Honest Boundary**: Clean-room authoring here is an engineering drafting and self-inspection discipline, not a formal third-party legal opinion or law-firm compliance certification.
 
