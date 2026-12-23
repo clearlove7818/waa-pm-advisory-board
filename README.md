@@ -29,7 +29,7 @@
 
 <a id="baseline"></a>
 ## 全局基线与当前交接状态
-- **版本与现场基线**：远端 Git 基线 `main@058a8b0`（标签 `v3.1.0`，仓库 [clearlove7818/waa-pm-advisory-board][repo]）；本地重构态 **`v3.2.0`（在途／本地态 · 2026-12-23）** 已完成 19 项审查缺陷清零、声明式多子代理盲审解耦（零宿主与委派表单耦合）、双入口携证过门、俞军周期硬锚定与 AI 核对税/算力倒挂核算，以及 `doc-vibe-map` 三文档活基线对齐。**Delta-Only 差集**：本机四端安装目录当前维持上一已推送基线 `v3.1.0`（其中 Antigravity CLI `~/.gemini/config/skills/waa-pm-advisory-board` 为独立物理目录，发布后须与 CC-Switch 一并同步）。
+- **版本与主线基线**：当前主线版本 **`v3.2.0`**（经 GitHub **`PR #1`** 合入 `main`，`2026-12-24`，基于上一发布标签 `v3.1.0` / `058a8b0`，仓库 [clearlove7818/waa-pm-advisory-board][repo]），已完成 19 项审查缺陷清零、声明式多子代理盲审解耦（零宿主与委派表单耦合）、双入口携证过门、俞军周期硬锚定与 AI 核对税/算力倒挂核算，以及 `doc-vibe-map` 三文档活基线对齐。**安装同步提示**：远端主线更新后可通过 CC-Switch 同步，Antigravity CLI `~/.gemini/config/skills/waa-pm-advisory-board` 为独立物理目录，须一并同步追平。
 - **静态结构与零强依赖**：当前共 14 个纯静态文本文件（`0` 脚本、`0` 执行位）：`SKILL.md`、`README.md`、`UPGRADE.md`、`UPSTREAM-BASELINE.md`、`THIRD_PARTY_NOTICES.md`、`LICENSE`、`agents/openai.yaml`、`references/{divergence-and-ruling,parallel-review,ecosystem-routing}.md` 与 `references/frameworks/{cagan-risk-empowered,torres-continuous-discovery,yujun-value-transaction,perri-build-trap}.md`。启用手动三锁（`disable-model-invocation: true` + `MANUAL-ONLY.` + `agents/openai.yaml` `allow_implicit_invocation: false`），零强制外部依赖（`waa-agent-delegation` 仅按声明式契约可选启用；生态接力 `11` 项现役 = `10` 项 `pm-*` + `grilling`，加 `1` 项备用 `product-manager-skills`）。
 - **验真与交接边界**：静态 10 项门禁、`doc-tool.mjs check`（`full_pass`）、6 道逻辑与算账沙盘校验及核心文件两轮干净工友盲审均已通过；四端安装同步后的真实模型交互实跑留待发布同步后真机观察。
 
