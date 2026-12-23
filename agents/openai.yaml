@@ -1,6 +1,6 @@
 interface:
   display_name: "waa PM Advisory Board"
   short_description: "Manual-only product decision board (Cagan/Torres/YuJun/Perri)"
-  default_prompt: "Use $waa-pm-advisory-board to pressure-test this product decision across Cagan, Torres, YuJun, and Build Trap lenses."
+  default_prompt: "Use $waa-pm-advisory-board to freeze the decision target and pressure-test this proposal with only the highest-risk lenses."
 policy:
   allow_implicit_invocation: false
